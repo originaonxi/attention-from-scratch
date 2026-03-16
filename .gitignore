@@ -1,0 +1,5 @@
+shakespeare.txt
+transformer_lm.pt
+__pycache__/
+.pytest_cache/
+*.pyc
